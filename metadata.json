@@ -1,0 +1,8 @@
+{
+  "name": "TRANSCRIPTOR",
+  "description": "Uma plataforma SaaS avançada para transcrição de áudio/vídeo e melhoria de resolução de mídia usando Inteligência Artificial de ponta.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
